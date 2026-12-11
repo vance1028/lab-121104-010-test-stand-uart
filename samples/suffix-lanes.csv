@@ -4,4 +4,5 @@ early,LB,mid+late
 late,LA,mid+late
 late,LB,fast+late
 any,W9,fast&mid
+any,Y10,independent
 any,S8,fast
