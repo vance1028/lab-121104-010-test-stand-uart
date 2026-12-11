@@ -1,5 +1,5 @@
 mode,tick,operation,recipient,origin,id
-early,19,fast-at-full-bit-boundary,B,run-a,rotor
+early,20,fast-at-full-bit-boundary,B,run-a,rotor
 early,25,actual-receive,B,run-a,rotor
 early,26,load-new,B,run-a,brake
 early,35,actual-receive,A,run-a,rotor

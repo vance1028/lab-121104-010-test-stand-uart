@@ -1,6 +1,6 @@
 case,window,from_cycle,to_cycle,side
 routine,serial,1,32,A+B
 boundary,original,1,37,A+B
-boundary,fast,19,37,B
+boundary,fast,20,37,B
 boundary,original-brake,21,37,B
 boundary,next-run,38,71,B
