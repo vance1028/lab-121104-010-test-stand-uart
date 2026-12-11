@@ -1,0 +1,11 @@
+case,cycle,event,id,origin,piece
+boundary,1,old-header,H1,run-a,rotor
+boundary,6,pause,T6,run-a,rotor
+boundary,7,reset,W7,run-a,rotor
+boundary,8,request,S8,run-a,rotor+brake
+boundary,9,attempt-use,W9,run-a,fast-slot
+boundary,19,other-brake,S19,run-b,brake
+boundary,21,brake,Q21,run-a,brake
+boundary,35,rx-a,R35,run-a,rotor
+boundary,37,rx-b,R37,run-a,rotor
+boundary,38,repeat,S8,run-a,rotor+brake

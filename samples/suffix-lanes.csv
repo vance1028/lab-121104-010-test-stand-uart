@@ -1,0 +1,7 @@
+physical_prefix,ticket,alternatives
+early,LA,fast+late
+early,LB,mid+late
+late,LA,mid+late
+late,LB,fast+late
+any,W9,fast&mid
+any,S8,fast
