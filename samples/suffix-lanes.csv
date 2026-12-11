@@ -1,8 +1,8 @@
 physical_prefix,ticket,alternatives
-early,LA,fast+late
-early,LB,mid+late
-late,LA,mid+late
-late,LB,fast+late
+early,LA,fast+mid+late+spare
+early,LB,mid+late+spare
+late,LA,mid+late+spare
+late,LB,fast+mid+late+spare
 any,W9,fast&mid
-any,Y10,independent
+any,Y10,spare
 any,S8,fast

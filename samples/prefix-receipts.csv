@@ -1,0 +1,4 @@
+mode,first_available,maximum_common_missing_edges,receipt_tick,interpretation
+early,7,1,20,early
+boundary,7,1,20,early
+positive,7,1,20,late

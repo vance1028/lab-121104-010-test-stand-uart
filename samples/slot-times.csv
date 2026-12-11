@@ -2,4 +2,4 @@ slot,from_tick,to_tick,resource
 fast,20,37,B-qualified-lane
 mid,38,70,reception-audit
 late,71,103,reception-audit
-independent,10,17,gauge-loop
+spare,104,136,reception-audit
