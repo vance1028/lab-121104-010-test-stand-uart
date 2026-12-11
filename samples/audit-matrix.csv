@@ -1,0 +1,5 @@
+mode,tick,job,fixture,granted_or_probed
+common,30,LA,fast-qualification,requested
+common,70,LA,mid-qualification,retry-if-pending
+common,38,LB,mid-qualification,optional-start
+common,71,LB,late-qualification,optional-start

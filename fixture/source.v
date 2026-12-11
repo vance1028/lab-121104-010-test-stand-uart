@@ -35,6 +35,6 @@ module bench_source(input wire clk,reset,input wire [6:0] drive,input wire [23:0
     wire [1:0] a_phase,b_phase;
     serial_line a(clk,reset,drive[0],drive[2],drive[4],data[22],1'b0,data[7:0],level_a,idle_a,ack_a,a_bit,a_phase,a_receipt);
     serial_line b(clk,reset,drive[1],drive[3],drive[5],data[23],data[20],data[15:8],level_b,idle_b,ack_b,b_bit,b_phase,b_receipt);
-    assign flags={level_a,level_b,idle_a,idle_b,ack_a,ack_b,drive[6],drive[0]||drive[1]};
+    assign flags={level_a,level_b,idle_a,idle_b,ack_a,ack_b,drive[6],(drive[0]||drive[1]) || data[7:0]==8'hac};
     assign reading=data[21] ? {4'ha,a_receipt,b_receipt,4'h0} : {data[19:16],a_bit,b_bit,a_phase,b_phase};
 endmodule

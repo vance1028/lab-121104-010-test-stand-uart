@@ -11,5 +11,8 @@ boundary,19,other-brake,S19,run-b,brake
 boundary,21,brake,Q21,run-a,brake
 boundary,35,rx-a,R35,run-a,rotor
 boundary,37,rx-b,R37,run-a,rotor
+boundary,30,audit-read,LA,run-a,existing-comparator
+early,30,audit-read,LA,run-a,existing-comparator
+early,70,audit-read,LA,run-a,existing-comparator
 boundary,38,repeat,S8,run-a,rotor+brake
 early,39,repeat,R37,run-a,brake
